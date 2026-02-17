@@ -1,0 +1,8 @@
+.avatar {
+  width: 150px;          /* taille de l’avatar */
+  height: 150px;         /* idem pour que ce soit carré */
+  border-radius: 50%;    /* rend l’image ronde */
+  display: block;        /* permet de centrer */
+  margin: 0 auto 20px;   /* centre et ajoute un espace en dessous */
+  border: 3px solid white; /* optionnel : contour blanc */
+}
